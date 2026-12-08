@@ -1,0 +1,20 @@
+{
+  "name": "scikit_reducedmodel",
+  "package": "scikit-reducedmodel",
+  "version": "1.0.0",
+  "title": "مكتبة scikit_reducedmodel للغة APL",
+  "description": "مكتبة skreducedmodel للغة APL. كلمات عربية للغة APL تلف حزمة skreducedmodel.",
+  "entry": "scikit_reducedmodel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scikit-reducedmodel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scikit_reducedmodel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scikit_reducedmodel"
+}
